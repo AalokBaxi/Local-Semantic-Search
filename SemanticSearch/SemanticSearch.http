@@ -1,0 +1,11 @@
+@SemanticSearch_HostAddress = https://localhost:7186
+
+### Test the Semantic Search with "Indian Sweet" query
+GET {{SemanticSearch_HostAddress}}/api/fruits/autocomplete?q=indian%20sweet
+Accept: application/json
+
+###
+
+### Test the Semantic Search with "Creamy Fat" query
+GET {{SemanticSearch_HostAddress}}/api/fruits/autocomplete?q=creamy%20fat
+Accept: application/json

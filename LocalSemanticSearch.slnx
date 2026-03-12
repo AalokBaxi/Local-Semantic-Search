@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="SemanticSearch/SemanticSearch.csproj" Id="acb722ea-c7b8-4b7a-b310-bfcb660677e3" />
+  <Project Path="SemanticSeeder/SemanticSeeder.csproj" Id="c5ca48a9-0745-4170-9052-4e1e93ef918f" />
+</Solution>

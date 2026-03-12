@@ -1,0 +1,602 @@
+[
+  {
+    "Id": 1,
+    "Code": "AU_MAC",
+    "Description": "Macadamia Nut",
+    "Vector": null
+  },
+  {
+    "Id": 2,
+    "Code": "AU_FNG",
+    "Description": "Finger Lime",
+    "Vector": null
+  },
+  {
+    "Id": 3,
+    "Code": "AU_QDN",
+    "Description": "Desert Quandong",
+    "Vector": null
+  },
+  {
+    "Id": 4,
+    "Code": "AU_LMN",
+    "Description": "Lemon Myrtle",
+    "Vector": null
+  },
+  {
+    "Id": 5,
+    "Code": "AU_RBY",
+    "Description": "Riberry",
+    "Vector": null
+  },
+  {
+    "Id": 6,
+    "Code": "AU_WPL",
+    "Description": "Illawarra Plum",
+    "Vector": null
+  },
+  {
+    "Id": 7,
+    "Code": "AU_KTP",
+    "Description": "Kakadu Plum",
+    "Vector": null
+  },
+  {
+    "Id": 8,
+    "Code": "AU_DTP",
+    "Description": "Davidson Plum",
+    "Vector": null
+  },
+  {
+    "Id": 9,
+    "Code": "AU_MTP",
+    "Description": "Muntries",
+    "Vector": null
+  },
+  {
+    "Id": 10,
+    "Code": "AU_BTP",
+    "Description": "Bush Tomato",
+    "Vector": null
+  },
+  {
+    "Id": 11,
+    "Code": "IN_ALP",
+    "Description": "Alphonso Mango",
+    "Vector": null
+  },
+  {
+    "Id": 12,
+    "Code": "IN_KES",
+    "Description": "Kesar Mango",
+    "Vector": null
+  },
+  {
+    "Id": 13,
+    "Code": "IN_CHV",
+    "Description": "Chausa Mango",
+    "Vector": null
+  },
+  {
+    "Id": 14,
+    "Code": "IN_CHM",
+    "Description": "Chikoo Sapodilla",
+    "Vector": null
+  },
+  {
+    "Id": 15,
+    "Code": "IN_JAM",
+    "Description": "Jamun Black Plum",
+    "Vector": null
+  },
+  {
+    "Id": 16,
+    "Code": "IN_CUS",
+    "Description": "Sitaphal Custard Apple",
+    "Vector": null
+  },
+  {
+    "Id": 17,
+    "Code": "IN_AML",
+    "Description": "Amla Indian Gooseberry",
+    "Vector": null
+  },
+  {
+    "Id": 18,
+    "Code": "IN_JKF",
+    "Description": "Kathal Jackfruit",
+    "Vector": null
+  },
+  {
+    "Id": 19,
+    "Code": "IN_GUA",
+    "Description": "Allahabad Safeda Guava",
+    "Vector": null
+  },
+  {
+    "Id": 20,
+    "Code": "IN_TAM",
+    "Description": "Imli Tamarind",
+    "Vector": null
+  },
+  {
+    "Id": 21,
+    "Code": "IN_BEL",
+    "Description": "Bael Wood Apple",
+    "Vector": null
+  },
+  {
+    "Id": 22,
+    "Code": "IN_PGR",
+    "Description": "Pomegranate Anar",
+    "Vector": null
+  },
+  {
+    "Id": 23,
+    "Code": "US_HNC",
+    "Description": "Honeycrisp Apple",
+    "Vector": null
+  },
+  {
+    "Id": 24,
+    "Code": "US_RDA",
+    "Description": "Red Delicious Apple",
+    "Vector": null
+  },
+  {
+    "Id": 25,
+    "Code": "US_BBS",
+    "Description": "Highbush Blueberry",
+    "Vector": null
+  },
+  {
+    "Id": 26,
+    "Code": "US_CRN",
+    "Description": "Cranberry",
+    "Vector": null
+  },
+  {
+    "Id": 27,
+    "Code": "US_CNK",
+    "Description": "Chinook Cherry",
+    "Vector": null
+  },
+  {
+    "Id": 28,
+    "Code": "US_WTM",
+    "Description": "Georgia Watermelon",
+    "Vector": null
+  },
+  {
+    "Id": 29,
+    "Code": "US_CVP",
+    "Description": "Concord Grape",
+    "Vector": null
+  },
+  {
+    "Id": 30,
+    "Code": "US_FDP",
+    "Description": "Florida Pomelo",
+    "Vector": null
+  },
+  {
+    "Id": 31,
+    "Code": "US_PAW",
+    "Description": "Pawpaw",
+    "Vector": null
+  },
+  {
+    "Id": 32,
+    "Code": "US_HVP",
+    "Description": "Hass Avocado",
+    "Vector": null
+  },
+  {
+    "Id": 33,
+    "Code": "US_BYS",
+    "Description": "Boysenberry",
+    "Vector": null
+  },
+  {
+    "Id": 34,
+    "Code": "US_MAR",
+    "Description": "Marionberry",
+    "Vector": null
+  },
+  {
+    "Id": 35,
+    "Code": "GL_BAN",
+    "Description": "Cavendish Banana",
+    "Vector": null
+  },
+  {
+    "Id": 36,
+    "Code": "GL_PNE",
+    "Description": "Golden Pineapple",
+    "Vector": null
+  },
+  {
+    "Id": 37,
+    "Code": "GL_KIW",
+    "Description": "Zespri SunGold Kiwi",
+    "Vector": null
+  },
+  {
+    "Id": 38,
+    "Code": "GL_STR",
+    "Description": "Garden Strawberry",
+    "Vector": null
+  },
+  {
+    "Id": 39,
+    "Code": "GL_ORG",
+    "Description": "Navel Orange",
+    "Vector": null
+  },
+  {
+    "Id": 40,
+    "Code": "GL_LEM",
+    "Description": "Meyer Lemon",
+    "Vector": null
+  },
+  {
+    "Id": 41,
+    "Code": "GL_LIM",
+    "Description": "Tahitian Lime",
+    "Vector": null
+  },
+  {
+    "Id": 42,
+    "Code": "GL_PEA",
+    "Description": "Yellow Nectarine",
+    "Vector": null
+  },
+  {
+    "Id": 43,
+    "Code": "GL_RAS",
+    "Description": "Heritage Red Raspberry",
+    "Vector": null
+  },
+  {
+    "Id": 44,
+    "Code": "GL_BLK",
+    "Description": "Blackberry",
+    "Vector": null
+  },
+  {
+    "Id": 45,
+    "Code": "GL_APR",
+    "Description": "Royal Apricot",
+    "Vector": null
+  },
+  {
+    "Id": 46,
+    "Code": "GL_FIG",
+    "Description": "Black Mission Fig",
+    "Vector": null
+  },
+  {
+    "Id": 47,
+    "Code": "GL_DAT",
+    "Description": "Medjool Date",
+    "Vector": null
+  },
+  {
+    "Id": 48,
+    "Code": "GL_COC",
+    "Description": "King Coconut",
+    "Vector": null
+  },
+  {
+    "Id": 49,
+    "Code": "GL_PAP",
+    "Description": "Solo Papaya",
+    "Vector": null
+  },
+  {
+    "Id": 50,
+    "Code": "GL_LYC",
+    "Description": "Brewster Lychee",
+    "Vector": null
+  },
+  {
+    "Id": 51,
+    "Code": "AU_MID",
+    "Description": "Midyim Berry",
+    "Vector": null
+  },
+  {
+    "Id": 52,
+    "Code": "AU_BPC",
+    "Description": "Blueberry Ash",
+    "Vector": null
+  },
+  {
+    "Id": 53,
+    "Code": "AU_CSP",
+    "Description": "Cedar Bay Cherry",
+    "Vector": null
+  },
+  {
+    "Id": 54,
+    "Code": "AU_WRP",
+    "Description": "Native Raspberry",
+    "Vector": null
+  },
+  {
+    "Id": 55,
+    "Code": "IN_LCH",
+    "Description": "Shahi Lychee",
+    "Vector": null
+  },
+  {
+    "Id": 56,
+    "Code": "IN_KRI",
+    "Description": "Krishna Phal Passion Fruit",
+    "Vector": null
+  },
+  {
+    "Id": 57,
+    "Code": "IN_BER",
+    "Description": "Indian Jujube Ber",
+    "Vector": null
+  },
+  {
+    "Id": 58,
+    "Code": "IN_KRP",
+    "Description": "Karonda",
+    "Vector": null
+  },
+  {
+    "Id": 59,
+    "Code": "IN_MNG",
+    "Description": "Mangosteen",
+    "Vector": null
+  },
+  {
+    "Id": 60,
+    "Code": "US_BPT",
+    "Description": "Black Walnut",
+    "Vector": null
+  },
+  {
+    "Id": 61,
+    "Code": "US_PCN",
+    "Description": "Pecan",
+    "Vector": null
+  },
+  {
+    "Id": 62,
+    "Code": "US_DBY",
+    "Description": "Dewberry",
+    "Vector": null
+  },
+  {
+    "Id": 63,
+    "Code": "US_ELB",
+    "Description": "American Elderberry",
+    "Vector": null
+  },
+  {
+    "Id": 64,
+    "Code": "US_PSM",
+    "Description": "American Persimmon",
+    "Vector": null
+  },
+  {
+    "Id": 65,
+    "Code": "GL_DRG",
+    "Description": "Pitaya Dragon Fruit",
+    "Vector": null
+  },
+  {
+    "Id": 66,
+    "Code": "GL_STF",
+    "Description": "Carambola Starfruit",
+    "Vector": null
+  },
+  {
+    "Id": 67,
+    "Code": "GL_DUR",
+    "Description": "Musang King Durian",
+    "Vector": null
+  },
+  {
+    "Id": 68,
+    "Code": "GL_RAM",
+    "Description": "Rambutan",
+    "Vector": null
+  },
+  {
+    "Id": 69,
+    "Code": "GL_LON",
+    "Description": "Longan",
+    "Vector": null
+  },
+  {
+    "Id": 70,
+    "Code": "GL_PRS",
+    "Description": "Fuyu Persimmon",
+    "Vector": null
+  },
+  {
+    "Id": 71,
+    "Code": "GL_QUI",
+    "Description": "Smyrna Quince",
+    "Vector": null
+  },
+  {
+    "Id": 72,
+    "Code": "GL_LOP",
+    "Description": "Loquat",
+    "Vector": null
+  },
+  {
+    "Id": 73,
+    "Code": "GL_GUA",
+    "Description": "Feijoa Pineapple Guava",
+    "Vector": null
+  },
+  {
+    "Id": 74,
+    "Code": "GL_PUM",
+    "Description": "Pomelo",
+    "Vector": null
+  },
+  {
+    "Id": 75,
+    "Code": "GL_KUM",
+    "Description": "Nagami Kumquat",
+    "Vector": null
+  },
+  {
+    "Id": 76,
+    "Code": "GL_TAN",
+    "Description": "Satsuma Mandarin",
+    "Vector": null
+  },
+  {
+    "Id": 77,
+    "Code": "GL_CST",
+    "Description": "Custard Apple",
+    "Vector": null
+  },
+  {
+    "Id": 78,
+    "Code": "GL_MAM",
+    "Description": "Mamey Sapote",
+    "Vector": null
+  },
+  {
+    "Id": 79,
+    "Code": "GL_SAL",
+    "Description": "Salak Snake Fruit",
+    "Vector": null
+  },
+  {
+    "Id": 80,
+    "Code": "GL_SOU",
+    "Description": "Soursop Guanabana",
+    "Vector": null
+  },
+  {
+    "Id": 81,
+    "Code": "AU_FGL",
+    "Description": "Bolwarra",
+    "Vector": null
+  },
+  {
+    "Id": 82,
+    "Code": "AU_DMB",
+    "Description": "Native Mulberry",
+    "Vector": null
+  },
+  {
+    "Id": 83,
+    "Code": "IN_PHA",
+    "Description": "Phalsa",
+    "Vector": null
+  },
+  {
+    "Id": 84,
+    "Code": "IN_KAM",
+    "Description": "Kamrakh Star Fruit",
+    "Vector": null
+  },
+  {
+    "Id": 85,
+    "Code": "US_MUS",
+    "Description": "Muscadine Grape",
+    "Vector": null
+  },
+  {
+    "Id": 86,
+    "Code": "US_SRV",
+    "Description": "Serviceberry",
+    "Vector": null
+  },
+  {
+    "Id": 87,
+    "Code": "GL_PRK",
+    "Description": "Prickly Pear",
+    "Vector": null
+  },
+  {
+    "Id": 88,
+    "Code": "GL_GOJ",
+    "Description": "Goji Berry",
+    "Vector": null
+  },
+  {
+    "Id": 89,
+    "Code": "GL_MUL",
+    "Description": "Black Mulberry",
+    "Vector": null
+  },
+  {
+    "Id": 90,
+    "Code": "GL_CUR",
+    "Description": "Blackcurrant",
+    "Vector": null
+  },
+  {
+    "Id": 91,
+    "Code": "GL_GOS",
+    "Description": "Gooseberry",
+    "Vector": null
+  },
+  {
+    "Id": 92,
+    "Code": "GL_HCK",
+    "Description": "Huckleberry",
+    "Vector": null
+  },
+  {
+    "Id": 93,
+    "Code": "GL_JOV",
+    "Description": "Java Apple",
+    "Vector": null
+  },
+  {
+    "Id": 94,
+    "Code": "GL_BTF",
+    "Description": "Breadfruit",
+    "Vector": null
+  },
+  {
+    "Id": 95,
+    "Code": "GL_TAM",
+    "Description": "Tamarillo",
+    "Vector": null
+  },
+  {
+    "Id": 96,
+    "Code": "GL_MON",
+    "Description": "Monstera Deliciosa",
+    "Vector": null
+  },
+  {
+    "Id": 97,
+    "Code": "GL_MIR",
+    "Description": "Miracle Fruit",
+    "Vector": null
+  },
+  {
+    "Id": 98,
+    "Code": "GL_SAN",
+    "Description": "Santol",
+    "Vector": null
+  },
+  {
+    "Id": 99,
+    "Code": "GL_LUK",
+    "Description": "Lucuma",
+    "Vector": null
+  },
+  {
+    "Id": 100,
+    "Code": "GL_BIM",
+    "Description": "Bilimbi",
+    "Vector": null
+  }
+]
