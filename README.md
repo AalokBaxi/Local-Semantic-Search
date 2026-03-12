@@ -1,81 +1,60 @@
-﻿# 🛠️ SemanticSeeder
+# 🛰️ Local Semantic Search (.NET 10)
 
-**SemanticSeeder** is a high-performance .NET 10 utility designed to bridge the gap between raw text and AI-powered search. It processes a standard dataset (like a list of fruits) and generates a "Searchable" version by calculating a mathematical **Vector** for every item.
-
-## 🧠 How it Works
-Traditional search looks for exact letters. **Semantic Search** looks for meaning. 
-
-1. **Load**: It reads your raw JSON data (e.g., `Fruits_Dataset.json`).
-2. **Translate**: It uses a **Tokenizer** to turn human words into numeric IDs.
-3. **Inference**: It passes those IDs through a local **AI Model (ONNX)**.
-4. **DNA Extraction**: It extracts a "Vector" (a list of 384 numbers) that represents the "DNA" of that text's meaning.
-5. **Save**: It saves a new `Fruits_Searchable.json` file that includes these vectors, ready for the API to use.
+A high-performance, local-first search ecosystem that combines **AI-driven Semantic Meaning** with **Traditional Keyword Boosting**. This toolkit allows you to perform "intelligent" searches—like finding a **"Sitaphal Custard Apple"** when searching for **"Indian Sweet"**—entirely offline on consumer-grade hardware.
 
 ---
 
-## 🏗️ Technical Foundation
+## 🏗️ Project Architecture
 
-### 1. The Model
-This project is configured to use the **bge-micro-v2** or **BGE-Small-en-v1.5** model, a world-class embedding model optimized for English.
+This solution is divided into two distinct phases to ensure maximum performance and separation of concerns:
 
-*   **Original Model on Hugging Face**: 
-    * [TaylorAI/bge-micro-v2](https://huggingface.co/TaylorAI/bge-micro-v2)
-    * [BAAI/bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5)
-*   **ONNX Optimized Version on Hugging Face**: 
-    * [TaylorAI/bge-micro-v2 (Quantized)](https://huggingface.co/TaylorAI/bge-micro-v2/tree/main/onnx)
-    * [BAAI/bge-small-en-v1.5 (Quantized)](https://huggingface.co/BAAI/bge-small-en-v1.5/tree/main/onnx)
-*   **Vector Size**: 384 dimensions.
+### 1. 🛠️ [SemanticSeeder](./SemanticSeeder)
+**The Data Factory.** 
+This utility processes your raw data (e.g., `Fruits_Dataset.json`) and uses a local **ONNX** AI model to pre-calculate a 384-dimensional "Mathematical DNA" (Vector) for every item. It saves this enriched data into a search-ready JSON file.
 
-Note: For `BGE-Small-en-v1.5` update the `model.onnx` to `model_quantized.onnx` in `C:\LocalSemanticSearch\assets\bge-small-en-v1.5`
+### 2. 🔍 [SemanticSearch.API](./SemanticSearch.API)
+**The Search Engine.** 
+A high-performance Web API that serves the enriched data. It uses **SIMD (Single Instruction, Multiple Data)** hardware acceleration to compare a user's query against thousands of vectors in milliseconds. It features a **Hybrid Logic** that balances AI "intelligence" with exact keyword matching.
 
-### 2. Performance & Portability
-*   **Local-First**: Runs entirely on the CPU using **ONNX Runtime**. No cloud costs, latency, or data privacy concerns.
-*   **Hardware Tuning**: Includes configurable `IntraOpNumThreads` and `ExecutionMode` settings. These allow the engine to be tuned for different environments, from a local laptop to high-end cloud servers.
-*   **SIMD Acceleration**: Utilizes `System.Numerics.Tensors` for hardware-accelerated mathematical operations.
+---
+
+## 🧠 Why "Local-First"?
+
+*   **Total Privacy**: No data ever leaves your machine. Perfect for sensitive or proprietary datasets.
+*   **Zero Cost**: No monthly OpenAI or Azure Cognitive Search subscriptions.
+*   **Zero Latency**: By running the AI models locally via **ONNX Runtime**, search results are delivered in sub-10ms "search-as-you-type" speed.
 
 ---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-*   **.NET 10 SDK**
-*   The `assets` folder must be located at the root of the solution (`C:\LocalSemanticSearch\assets`).
+*   **.NET 10 SDK (LTS)**
+*   **Visual Studio 2022/2026** (with .NET 10 support)
 
-### Configuration
-You can toggle between different models by changing the `ModelFolderName` variable in `Program.cs`:
-```csharp
-// Targets the specific model folder like bge-micro-v2 or bge-small-en-v1.5
-const string ModelFolderName = "bge-small-en-v1.5"; 
-```
----
-
-## 🚀 Execution
-
-### Running the Seeder
-*   Ensure your source data is in `assets/Fruits_Dataset.json`.
-*   Open the solution in Visual Studio or use the CLI: `dotnet run`.
-*   The console will display a `[✓]` for every item successfully processed.
-*   The final searchable file will be saved directly into the model's specific asset folder: `assets/[ModelFolderName]/Fruits_Searchable.json`
+### Setup & Execution  
+1.  **Clone the Repository**: Ensure the `assets` folder is located at the root: `C:\LocalSemanticSearch\assets`.
+2.  **Seed the Data**: Run the **SemanticSeeder** project first. This will generate the `Fruits_Searchable.json` file inside your chosen model's asset folder.
+3.  **Launch the API**: Run the **SemanticSearch.API** project.
+4.  **Explore**: Navigate to `https://localhost:7186/index.html` to use the interactive search interface.
+ 
+Note: Update the SolutionRoot path in appsettings.json to match your local folder location.
 
 ---
 
-## 📄 Data Format Example
+## 📖 Case Study: The "Indian Sweet" Logic
 
-Input (`Fruits_Dataset.json`):
-```json
-{
-  "Id": 1,
-  "Code": "AU_MAC",
-  "Description": "Macadamia Nut"
-}
-```
+This project demonstrates **Hybrid Intelligence**. When a user searches for **"Indian Sweet"**, the system uses two layers of logic:
 
-Output (`Fruits_Searchable.json`):
-```json
-{
-  "Id": 1,
-  "Code": "AU_MAC",
-  "Description": "Macadamia Nut",
-  "Vector": [ 0.0123, -0.0456, 0.7891, ... ] 
-}
-```
+*   **Layer 1 (Lexical)**: The `0.02` Keyword Boost ensures that fruits with the word "Indian" in their description (like **Amla**) rise to the top.
+*   **Layer 2 (Semantic)**: The AI "Brain" understands that "Custard" and "Apple" represent sweet flavor profiles, correctly ranking the **Sitaphal Custard Apple** in the top 3, even without an exact keyword match.
+
+---
+
+## 🛠️ Technical Stack
+*   **Language**: C# / .NET 10
+*   **AI Inference**: Microsoft.ML.OnnxRuntime
+*   **Math Acceleration**: System.Numerics.Tensors (SIMD)
+*   **Supported Models**: 
+    * `BAAI bge-small-en-v1.5` (High-Precision)
+    * `TaylorAI bge-micro-v2` (Ultra-Fast)
